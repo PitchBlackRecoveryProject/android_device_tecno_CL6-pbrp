@@ -5,16 +5,19 @@
 #
 
 # Inherit from TECNO-CLA5device
-$(call inherit-product, device/tecno/TECNO-CL6/device.mk)
+$(call inherit-product, device/TECNO/CL6/device.mk)
 
 # Inherit some common TWRP stuff.
 $(call inherit-product, vendor/pb/config/common.mk)
 
 # Product Specifics
-PRODUCT_NAME := twrp_CL6
-PRODUCT_DEVICE := TECNO-CL6
+PRODUCT_NAME := pb_CL6
+PRODUCT_DEVICE := CL6
 PRODUCT_BRAND := TECNO
 PRODUCT_MODEL := TECNO CL6
 PRODUCT_MANUFACTURER := TECNO
 
 PRODUCT_GMS_CLIENTID_BASE := android-transsion
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    PRODUCT_DEVICE=TECNO-CL6
